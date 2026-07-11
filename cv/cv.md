@@ -84,7 +84,7 @@ Regular teaching includes:
 
 ## Software
 
-- Work used in the R statistical software for the Wilcoxon distribution implementation; see R Bugzilla issue 18655, R source file `src/nmath/wilcox.c`, and the 1984 note on partitions and the Wilcoxon-Mann-Whitney test.
+- Work used in R's implementation of the Wilcoxon distribution; see [Software and Data Contributions](../publications/#software-and-data-contributions).
 
 ## Professional Activities
 
