@@ -80,28 +80,28 @@ Links to archived PDFs where neither DOI nor Refubium links are available.
 ## Additional Publications and Contributions from the CV
 
 - A. Loeffler. "Discussion of ‘Capital Market Equilibrium with Imperfect Competition: The Case of the ECB’s Asset Purchase Programme’ by Koziol/Neus." 2020. [Refubium](https://refubium.fu-berlin.de/handle/fub188/30142)
+- L. Knoll, L. Kruschwitz, A. Loeffler, and D. Lorenz. "Time to Say Goodbye: Naht das Ende für die IDW-Vorgaben zum einheitlichen Basiszins?" *Bewertungspraktiker*, 11/2019, 98-103.
 - L. Knoll, L. Kruschwitz, A. Loeffler, and D. Lorenz. "Response to Vasicek and Blume Betas: Back to the Future (Parts I and II)." *The Value Examiner*, July/August 2019, 22-26.
 - L. Knoll, L. Kruschwitz, and A. Loeffler. "Der Basiszinssatz in der Unternehmensbewertung." *RWZ*, 5/2019, 139-145.
-- L. Knoll, L. Kruschwitz, A. Loeffler, and D. Lorenz. "Time to Say Goodbye: Naht das Ende für die IDW-Vorgaben zum einheitlichen Basiszins?" *Bewertungspraktiker*, 11/2019, 98-103.
 - L. Kruschwitz and A. Loeffler. *Die Brownsche Bewegung: Eine gründliche Einführung für Ökonomen*. Books on Demand, 2016.
-- L. Kruschwitz and A. Loeffler. "Buchbesprechung Frank Richter: Mergers & Acquisitions." *Die Wirtschaftsprüfung*, 58, 2005, 1009-1010.
 - L. Kruschwitz and A. Loeffler. "Erwiderungen auf die Bemerkungen Frank Richters zur Buchbesprechung Mergers & Acquisitions." *Die Wirtschaftsprüfung*, 59, 2006, 342-343.
+- L. Kruschwitz and A. Loeffler. "Buchbesprechung Frank Richter: Mergers & Acquisitions." *Die Wirtschaftsprüfung*, 58, 2005, 1009-1010.
 - A. Loeffler. "Virtuelle Tutorien in der Lehre." *Wirtschaftswissenschaftliches Studium*, 34(8), 2005, 414-417.
 - L. Kruschwitz and A. Loeffler. "Mehr Fragen als Antworten im Zusammenhang mit Steuervorteilen bei der Unternehmensbewertung." In H. Dirrigl, D. Wellisch, and E. Wenger, eds., *Steuern, Rechnungslegung und Kapitalmarkt*, Deutscher Universitätsverlag, 2004, 85-100.
+- P. Baake, R. Borck, and A. Loeffler. "Complexity and Progressivity in Income Tax Design: Deductions for Work-Related Expenses." *International Tax and Public Finance*, 11, 2004, 1-14. [DOI](https://doi.org/10.1023/B:ITAX.0000021973.38388.DA)
+- A. Loeffler. "Gewichtete Kapitalkosten (WACC) in der Unternehmensbewertung - Replik zu Schwetzler/Rapp." *FinanzBetrieb*, 5, 2002, 505-509.
+- T. Hens, J. Laitenberger, and A. Loeffler. "Two Remarks on the Uniqueness of Equilibria in the CAPM." *Journal of Mathematical Economics*, 37, 2002, 123-132. [DOI](https://doi.org/10.1016/S0304-4068(02)00012-5)
 - L. Kruschwitz and A. Loeffler. "DCF-Verfahren, Finanzierungspolitik und Steuern." In G. Seicht, ed., *Jahrbuch für Controlling und Rechnungswesen 2001*, Orac, Vienna, 2001, 101-116. [PDF](../assets/pdfs/KruschwitzLoeffler_2001_-_Jahrbuch_fuer_Controlling_und_Rechnungswesen_2001_-_DCF-Verfahren_Finanzi.pdf)
+- A. Loeffler. "A μ-σ Risk Aversion Paradox and Wealth Dependent Utility." *Journal of Risk and Uncertainty*, 23(1), 2001, 57-73. [DOI](https://doi.org/10.1023/A:1011164615592)
+- W. Elberfeld and A. Loeffler. "An Analysis of Stability Sets in Pure Coordination Games." *Theory and Decision*, 49, 2000, 235-249. [DOI](https://doi.org/10.1023/A:1026566915626)
+- L. Kruschwitz and A. Loeffler. "Die Amortisationsrechnung ist besser als ihr Ruf!" *OR Spectrum*, 21, 1999, 287-303.
+- A. Loeffler. "Debreu's Decomposition and Aggregate Demand Functions." *Economics Letters*, 63, 1999, 217-223. [DOI](https://doi.org/10.1016/S0165-1765(99)00021-X)
 - L. Kruschwitz and A. Loeffler. "Erwiderung auf Frank Richter: Unternehmensbewertung bei variablem Verschuldungsgrad." *Zeitschrift für Bankrecht und Bankbetriebswirtschaftslehre*, 1998, 379.
 - A. Loeffler. "Das CAPM mit Steuern." *Wirtschaftswissenschaftliches Studium*, 27, 1998, 420-422.
-- A. Loeffler. "Gewichtete Kapitalkosten (WACC) in der Unternehmensbewertung - Replik zu Schwetzler/Rapp." *FinanzBetrieb*, 5, 2002, 505-509.
-- L. Kruschwitz and A. Loeffler. "Die Amortisationsrechnung ist besser als ihr Ruf!" *OR Spectrum*, 21, 1999, 287-303.
+- J.-M. Bottazzi, T. Hens, and A. Loeffler. "Market Demand Functions in the CAPM." *Journal of Economic Theory*, 79, 1998, 192-206. [DOI](https://doi.org/10.1006/jeth.1997.2370)
 - L. Kruschwitz and A. Loeffler. "Ross' APT ist gescheitert. Was nun?" *Zeitschrift für betriebswirtschaftliche Forschung*, 49, 1997, 644-651.
 - A. Loeffler. "Variance aversion implies μ-σ criterion." *Journal of Economic Theory*, 69, 1996, 532-539.
 - T. Hens and A. Loeffler. "Gross Substitution in Financial Markets." *Economics Letters*, 49, 1995, 39-43. [DOI](https://doi.org/10.1016/0165-1765(94)00647-K)
-- J.-M. Bottazzi, T. Hens, and A. Loeffler. "Market Demand Functions in the CAPM." *Journal of Economic Theory*, 79, 1998, 192-206. [DOI](https://doi.org/10.1006/jeth.1997.2370)
-- A. Loeffler. "Debreu's Decomposition and Aggregate Demand Functions." *Economics Letters*, 63, 1999, 217-223. [DOI](https://doi.org/10.1016/S0165-1765(99)00021-X)
-- W. Elberfeld and A. Loeffler. "An Analysis of Stability Sets in Pure Coordination Games." *Theory and Decision*, 49, 2000, 235-249. [DOI](https://doi.org/10.1023/A:1026566915626)
-- A. Loeffler. "A μ-σ Risk Aversion Paradox and Wealth Dependent Utility." *Journal of Risk and Uncertainty*, 23(1), 2001, 57-73. [DOI](https://doi.org/10.1023/A:1011164615592)
-- T. Hens, J. Laitenberger, and A. Loeffler. "Two Remarks on the Uniqueness of Equilibria in the CAPM." *Journal of Mathematical Economics*, 37, 2002, 123-132. [DOI](https://doi.org/10.1016/S0304-4068(02)00012-5)
-- P. Baake, R. Borck, and A. Loeffler. "Complexity and Progressivity in Income Tax Design: Deductions for Work-Related Expenses." *International Tax and Public Finance*, 11, 2004, 1-14. [DOI](https://doi.org/10.1023/B:ITAX.0000021973.38388.DA)
 
 ## Software and Data Contributions
 
