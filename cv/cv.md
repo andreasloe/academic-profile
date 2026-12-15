@@ -86,6 +86,8 @@ Regular teaching includes:
 
 - Work used in R's implementation of the Wilcoxon distribution; see [Software and Data Contributions](../publications/#software-and-data-contributions).
 
+- 2026-present: Contributor to [MathFin](https://github.com/formal-applied-math/formal-mathfin), an open-source library for mathematical finance in Lean 4. Formalization of the [mathematical foundations of stochastic discounted cash flow theory](https://github.com/formal-applied-math/formal-mathfin/tree/main/MathFin/Pricing/DCF), with ongoing work on firm valuation under corporate income taxation and debt financing.
+
 ## Professional Activities
 
 Professional activities include seminars and advisory work on corporate finance, cash flow analysis, firm valuation, cost of capital, forecasting of financial statements, and related topics for firms and institutions, including Roland Berger, BHF-Bank, Management Circle, NordLB, and court-related expert work in Germany and Israel. 
